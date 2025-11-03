@@ -1,0 +1,201 @@
+product_id,category,subcategory,base_price
+P0001,Dairy & Bakery,Butter,904.0
+P0002,Dairy & Bakery,Butter,374.51
+P0003,Snacks,Namkeen,1197.21
+P0004,Snacks,Namkeen,415.99
+P0005,Dairy & Bakery,Milk,1327.71
+P0006,Dairy & Bakery,Milk,403.94
+P0007,Beverages,Energy Drinks,608.01
+P0008,Snacks,Chips,1441.8
+P0009,Groceries,Fruits,268.04
+P0010,Dairy & Bakery,Milk,888.99
+P0011,Dairy & Bakery,Butter,996.8
+P0012,Personal Care,Soap,764.34
+P0013,Snacks,Namkeen,848.04
+P0014,Dairy & Bakery,Milk,1476.16
+P0015,Dairy & Bakery,Bread,430.4
+P0016,Beverages,Juices,904.6
+P0017,Snacks,Chips,731.26
+P0018,Personal Care,Shampoo,811.05
+P0019,Dairy & Bakery,Milk,1140.66
+P0020,Snacks,Chips,1130.81
+P0021,Snacks,Namkeen,1415.55
+P0022,Groceries,Fruits,269.95
+P0023,Beverages,Juices,1060.35
+P0024,Dairy & Bakery,Butter,954.63
+P0025,Personal Care,Soap,296.7
+P0026,Groceries,Fruits,1163.67
+P0027,Groceries,Grains,214.4
+P0028,Beverages,Juices,1148.22
+P0029,Dairy & Bakery,Butter,490.81
+P0030,Personal Care,Toothpaste,202.47
+P0031,Beverages,Juices,459.29
+P0032,Groceries,Fruits,736.0
+P0033,Snacks,Chips,757.97
+P0034,Snacks,Chips,1032.72
+P0035,Dairy & Bakery,Butter,653.42
+P0036,Snacks,Biscuits,663.67
+P0037,Beverages,Juices,409.07
+P0038,Household,Storage,1067.04
+P0039,Snacks,Namkeen,367.77
+P0040,Beverages,Energy Drinks,281.77
+P0041,Snacks,Biscuits,785.92
+P0042,Snacks,Chips,286.79
+P0043,Household,Storage,926.04
+P0044,Groceries,Grains,454.96
+P0045,Beverages,Soft Drinks,1050.01
+P0046,Beverages,Juices,638.36
+P0047,Personal Care,Soap,663.5
+P0048,Household,Utensils,357.65
+P0049,Snacks,Namkeen,1109.71
+P0050,Dairy & Bakery,Milk,247.43
+P0051,Beverages,Soft Drinks,391.13
+P0052,Personal Care,Toothpaste,1378.29
+P0053,Household,Cleaning,479.31
+P0054,Beverages,Juices,1050.37
+P0055,Household,Storage,292.52
+P0056,Beverages,Juices,468.03
+P0057,Dairy & Bakery,Butter,399.02
+P0058,Groceries,Grains,615.07
+P0059,Household,Utensils,254.87
+P0060,Dairy & Bakery,Butter,135.26
+P0061,Personal Care,Soap,322.72
+P0062,Beverages,Soft Drinks,690.14
+P0063,Dairy & Bakery,Milk,1179.12
+P0064,Groceries,Vegetables,742.4
+P0065,Snacks,Chips,1198.89
+P0066,Personal Care,Toothpaste,987.56
+P0067,Dairy & Bakery,Bread,147.97
+P0068,Snacks,Biscuits,578.83
+P0069,Groceries,Grains,751.5
+P0070,Beverages,Energy Drinks,1227.31
+P0071,Personal Care,Shampoo,1417.05
+P0072,Snacks,Biscuits,346.88
+P0073,Dairy & Bakery,Milk,929.79
+P0074,Dairy & Bakery,Milk,1354.56
+P0075,Personal Care,Soap,1370.18
+P0076,Household,Storage,1115.6
+P0077,Snacks,Chips,227.74
+P0078,Household,Cleaning,835.08
+P0079,Snacks,Biscuits,734.03
+P0080,Dairy & Bakery,Milk,459.58
+P0081,Snacks,Namkeen,960.76
+P0082,Dairy & Bakery,Bread,485.65
+P0083,Snacks,Biscuits,978.76
+P0084,Personal Care,Shampoo,750.37
+P0085,Household,Storage,1247.26
+P0086,Snacks,Chips,909.56
+P0087,Beverages,Energy Drinks,321.62
+P0088,Snacks,Biscuits,1264.6
+P0089,Groceries,Vegetables,61.33
+P0090,Personal Care,Shampoo,264.99
+P0091,Beverages,Energy Drinks,109.13
+P0092,Dairy & Bakery,Butter,238.31
+P0093,Snacks,Biscuits,1020.21
+P0094,Household,Storage,670.38
+P0095,Dairy & Bakery,Bread,1499.09
+P0096,Snacks,Chips,109.43
+P0097,Dairy & Bakery,Bread,997.04
+P0098,Groceries,Vegetables,910.01
+P0099,Household,Cleaning,1040.25
+P0100,Personal Care,Shampoo,1314.92
+P0101,Household,Storage,322.76
+P0102,Dairy & Bakery,Bread,1392.98
+P0103,Beverages,Energy Drinks,77.23
+P0104,Groceries,Vegetables,1274.59
+P0105,Personal Care,Toothpaste,799.5
+P0106,Personal Care,Soap,1277.02
+P0107,Beverages,Energy Drinks,175.63
+P0108,Household,Storage,887.32
+P0109,Beverages,Soft Drinks,1101.12
+P0110,Household,Cleaning,371.7
+P0111,Personal Care,Shampoo,974.91
+P0112,Personal Care,Shampoo,743.25
+P0113,Snacks,Biscuits,624.89
+P0114,Household,Cleaning,697.39
+P0115,Personal Care,Soap,189.31
+P0116,Beverages,Energy Drinks,1236.31
+P0117,Household,Cleaning,1483.23
+P0118,Personal Care,Toothpaste,642.93
+P0119,Beverages,Energy Drinks,795.16
+P0120,Dairy & Bakery,Bread,536.85
+P0121,Snacks,Biscuits,169.91
+P0122,Snacks,Biscuits,627.48
+P0123,Household,Cleaning,1145.1
+P0124,Groceries,Fruits,374.32
+P0125,Beverages,Soft Drinks,1121.68
+P0126,Personal Care,Shampoo,1050.82
+P0127,Personal Care,Shampoo,749.47
+P0128,Snacks,Namkeen,453.25
+P0129,Household,Storage,128.56
+P0130,Dairy & Bakery,Bread,327.28
+P0131,Snacks,Namkeen,692.61
+P0132,Personal Care,Soap,829.75
+P0133,Groceries,Grains,333.49
+P0134,Household,Cleaning,1373.64
+P0135,Groceries,Vegetables,171.78
+P0136,Dairy & Bakery,Bread,1497.32
+P0137,Personal Care,Shampoo,521.82
+P0138,Groceries,Grains,627.92
+P0139,Household,Storage,952.68
+P0140,Snacks,Chips,1244.9
+P0141,Personal Care,Toothpaste,246.01
+P0142,Beverages,Soft Drinks,897.05
+P0143,Personal Care,Shampoo,640.73
+P0144,Personal Care,Shampoo,468.76
+P0145,Groceries,Fruits,1123.34
+P0146,Groceries,Vegetables,329.13
+P0147,Household,Utensils,1314.23
+P0148,Household,Cleaning,300.87
+P0149,Beverages,Juices,1298.21
+P0150,Snacks,Biscuits,273.41
+P0151,Snacks,Biscuits,784.59
+P0152,Snacks,Chips,1039.0
+P0153,Groceries,Vegetables,1174.16
+P0154,Dairy & Bakery,Butter,215.69
+P0155,Beverages,Juices,588.39
+P0156,Snacks,Chips,535.05
+P0157,Groceries,Vegetables,1388.49
+P0158,Personal Care,Shampoo,752.41
+P0159,Personal Care,Toothpaste,1330.25
+P0160,Snacks,Biscuits,296.03
+P0161,Snacks,Chips,334.35
+P0162,Groceries,Fruits,354.55
+P0163,Dairy & Bakery,Butter,1336.62
+P0164,Personal Care,Toothpaste,1420.47
+P0165,Dairy & Bakery,Bread,284.73
+P0166,Groceries,Vegetables,212.29
+P0167,Beverages,Energy Drinks,925.38
+P0168,Dairy & Bakery,Bread,307.48
+P0169,Snacks,Namkeen,1259.41
+P0170,Dairy & Bakery,Butter,267.06
+P0171,Personal Care,Toothpaste,208.87
+P0172,Personal Care,Toothpaste,1357.67
+P0173,Groceries,Vegetables,1105.4
+P0174,Beverages,Soft Drinks,507.17
+P0175,Snacks,Chips,1159.01
+P0176,Household,Storage,914.66
+P0177,Beverages,Soft Drinks,53.7
+P0178,Household,Cleaning,1443.15
+P0179,Personal Care,Toothpaste,1450.7
+P0180,Personal Care,Toothpaste,1331.26
+P0181,Household,Utensils,106.81
+P0182,Snacks,Biscuits,1036.52
+P0183,Groceries,Grains,283.07
+P0184,Beverages,Juices,251.75
+P0185,Dairy & Bakery,Butter,1196.52
+P0186,Personal Care,Shampoo,383.73
+P0187,Beverages,Juices,1040.54
+P0188,Groceries,Vegetables,670.81
+P0189,Snacks,Biscuits,1292.71
+P0190,Dairy & Bakery,Butter,959.79
+P0191,Personal Care,Toothpaste,841.78
+P0192,Personal Care,Toothpaste,503.94
+P0193,Personal Care,Soap,286.29
+P0194,Snacks,Chips,1114.13
+P0195,Snacks,Chips,778.84
+P0196,Snacks,Chips,1258.59
+P0197,Dairy & Bakery,Bread,912.29
+P0198,Beverages,Energy Drinks,1024.1
+P0199,Household,Utensils,872.14
+P0200,Household,Utensils,52.04
